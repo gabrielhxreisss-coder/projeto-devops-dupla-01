@@ -36,4 +36,8 @@ Fiquei responsável pela página de status da aplicação, atualizando o workflo
 
 **Aluna B — Ariely Eduarda Albieri da Silva**
 
-A completar pelo aluno B.
+Responsável por atualizar o Dockerfile, adicionando as instruções ARG e ENV para identificar a versão da aplicação, e criar o workflow publicar-imagem.yml, utilizado para automatizar os testes e a publicação das imagens no GitHub Container Registry (GHCR).
+
+Também fui responsável por publicar as versões v1 e v2. Durante a publicação da v1, ocorreu um problema de permissão no GHCR, que foi resolvido pelo aluno A ao ajustar as permissões do pacote.
+
+Na simulação da falha, alterei a porta da aplicação no arquivo app/app.py, de 5000 para 5001. Com isso, a versão v2 foi publicada, mas apresentou falha ao tentar acessar a aplicação pela porta esperada (5000). Após identificar o problema por meio dos logs do Docker, realizei o rollback operacional, voltando a executar a imagem v1, que respondeu corretamente.
